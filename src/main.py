@@ -2,9 +2,9 @@ from __future__ import annotations
 
 import json
 
-from pipeline_blueprint import build_pipeline_matrix, validate_pipeline_matrix
-from platform_profile import demo_profile, to_release_payload
-from policy_validator import validate_release_payload
+from src.pipeline_blueprint import build_pipeline_matrix, validate_pipeline_matrix
+from src.platform_profile import demo_profile, to_release_payload
+from src.policy_validator import validate_release_payload
 
 
 def run_demo() -> dict:
