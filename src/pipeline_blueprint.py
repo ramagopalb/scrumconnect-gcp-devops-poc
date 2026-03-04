@@ -24,7 +24,7 @@ DEFAULT_STAGES: List[PipelineStage] = [
 def build_pipeline_matrix() -> Dict[str, List[str]]:
     """Return normalized pipeline stage names across supported CI providers."""
     return {
-        "azure_devops": [stage.name for stage in DEFAULT_STAGES],
+        "gcp_cloud_build": [stage.name for stage in DEFAULT_STAGES],
         "github_actions": [stage.name for stage in DEFAULT_STAGES],
         "gitlab_ci": [stage.name for stage in DEFAULT_STAGES],
     }

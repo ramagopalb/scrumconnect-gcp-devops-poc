@@ -1,16 +1,16 @@
-# Proactive DevOps Platform POC
+﻿# Scrumconnect GCP DevOps POC
 
-A focused POC for the Proactive Appointments DevOps Engineer role (JS11432JS), demonstrating:
-- CI/CD blueprint coverage for Azure DevOps, GitHub Actions, and GitLab runners
-- Terraform-driven platform baseline with OpenShift/Kubernetes deployment controls
-- Observability profile checks for Grafana/Datadog/Prometheus style stacks
+A focused POC for the Scrumconnect DevOps Engineer role (JobServe ref `fl5wk`), demonstrating:
+- CI/CD blueprint coverage for GCP Cloud Build, GitHub Actions, and GitLab CI
+- Terraform-driven platform baseline for Kubernetes/Cloud Run style deployment
+- Observability profile checks for Cloud Monitoring, Cloud Logging, and Grafana
 - Authentication policy validation for OAuth/SAML readiness
 
 ## Features
 - **Pipeline matrix engine**: Emits a normalized stage plan across 3 CI systems.
-- **Infrastructure profile**: Produces OpenShift-ready deployment profile (Terraform + Kubernetes).
+- **Infrastructure profile**: Produces a Terraform-first GCP deployment profile.
 - **Security/auth policy validator**: Verifies OAuth/SAML and mandatory controls.
-- **Observability validator**: Checks for required metrics/logs/traces/alerts coverage.
+- **Observability validator**: Checks required metrics/logs/traces/alerts coverage.
 - **CLI demo**: One command to generate and validate an example platform profile.
 
 ## Quick Start
@@ -24,7 +24,7 @@ python -m src.main --demo
 
 ## Project Layout
 ```text
-proactive-devops-platform-poc/
+scrumconnect-gcp-devops-poc/
   README.md
   requirements.txt
   src/
@@ -38,10 +38,10 @@ proactive-devops-platform-poc/
 ```
 
 ## Why this aligns to the JD
-- Maps directly to **Azure DevOps/GitHub/GitLab CI pipelines** requirement.
-- Encodes **Terraform + Kubernetes/OpenShift** platform concerns.
+- Maps to **GCP + GitHub-centric CI/CD pipelines** requirement.
+- Encodes **Terraform + Kubernetes/Cloud Run** platform concerns.
 - Verifies **OAuth/SAML** policy presence.
-- Ensures **observability readiness** before release.
+- Ensures **Cloud Monitoring/Logging observability readiness** before release.
 
 ## License
 POC for job application/demo use.

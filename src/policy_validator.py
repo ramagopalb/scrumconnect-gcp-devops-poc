@@ -21,10 +21,12 @@ def validate_observability(payload: Dict[str, object]) -> List[str]:
     obs = payload.get("observability", {})
     tools = {t.lower() for t in obs.get("tools", [])}
 
-    needed = {"grafana", "prometheus"}
-    missing = needed.difference(tools)
-    if missing:
-        issues.append(f"Missing core observability tools: {sorted(missing)}")
+    if "grafana" not in tools:
+        issues.append("Missing core observability tool: grafana")
+
+    metrics_backends = {"prometheus", "cloud_monitoring"}
+    if not tools.intersection(metrics_backends):
+        issues.append("Missing metrics backend: need prometheus or cloud_monitoring")
 
     if not obs.get("alerts_required", False):
         issues.append("Alerts requirement must be enabled")

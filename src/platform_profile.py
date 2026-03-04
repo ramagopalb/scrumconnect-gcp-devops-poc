@@ -15,11 +15,11 @@ class PlatformProfile:
 
 def demo_profile() -> PlatformProfile:
     return PlatformProfile(
-        cloud="azure",
+        cloud="gcp",
         iac_tool="terraform",
-        orchestrator="openshift",
+        orchestrator="kubernetes_cloud_run",
         auth_protocols=["oauth", "saml"],
-        observability_stack=["grafana", "prometheus", "datadog"],
+        observability_stack=["cloud_monitoring", "cloud_logging", "grafana"],
     )
 
 
